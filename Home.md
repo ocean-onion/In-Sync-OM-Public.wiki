@@ -1,4 +1,4 @@
-# Welcome to The Mind wiki!
+# Welcome to the In Sync wiki!
 
 ## Content
 ###  - [Installation](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/Installation)
