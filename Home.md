@@ -5,4 +5,5 @@
 ###  - [License](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/License)
 ###  - [Structure](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/Structure)
 
-#### ![Add a heading (1)](https://github.com/user-attachments/assets/8fdf9f87-658d-4036-b170-b0ef9c5da7ca)
+![Add a heading (3)](https://github.com/user-attachments/assets/6e464f3f-450c-4b8b-a0c2-07b92c3be407)
+
