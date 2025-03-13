@@ -1,6 +1,6 @@
-# Welcome to the The Mind wiki!
+# Welcome to The Mind wiki!
 
 ## Content
- - Installation
- - License
- - Structure
+###  - [Installation](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/Installation)
+###  - [License](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/License)
+###  - [Structure](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/Structure)
