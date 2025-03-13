@@ -37,4 +37,4 @@ InSync/
 - **utils/tools.py**: Developer commands for testing and debugging
 - **games/testfunc.py**: Testing utilities for individual functions
 
-## [WIKI](https://github.com/ocean-onion/In-/wiki)
+## [WIKI](https://github.com/ocean-onion/In-Sync-OM-Public/wiki)
