@@ -1,37 +1,22 @@
 
-# How to play the game
+# In Sync Game
 
-## Installation
+### 0.3.1
+---
 
-You can install In Sync Game using pip:
+A cooperative card game where players attempt to play cards in ascending order without communicating.
 
-```bash
-pip install git+https://github.com/ocean-onion/In-Sync-OM-Public.git
-```
+## DOCUMENTS
+- **[WIKI](https://github.com/ocean-onion/In-Sync-OM-Public/wiki)**
 
-## Running the Game
+## About the Game
 
-After installation, you can run the game in two ways:
+In Sync is a cooperative card game where players must work together to play cards in sequence without communicating. The challenge comes from the collective intuition of when to play your cards.
 
-1. Using the command-line entry point:
-   ```bash
-   insync-game
-   ```
+## Features
 
-2. Or by directly running the module:
-   ```bash
-   python -m main
-   ```
-
-You can choose between:
-- (S) Styled game with colors
-- (P) Plain text game
-- (T) Test functions
-
-## Game Rules
-
-1. Players are dealt cards from a deck numbered 1-70
-2. Players must play their cards in ascending order
-3. No communication allowed between players about their cards
-4. If a card is played out of order, the game ends
-5. If all cards are played in correct order, players win
+- Multiple game styles (Plain and Styled with colors)
+- Real-time gameplay (any player can play at any time)
+- Privacy mechanisms for viewing cards
+- Card history tracking
+- Developer commands for testing and debugging
