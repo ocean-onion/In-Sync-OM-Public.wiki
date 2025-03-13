@@ -16,8 +16,8 @@ InSync/
 │
 │
 ├── utils/                   # Utility functions
-│   ├── utilities.py         # Shared utility functions
-│   └── tools.py             # Developer commands
+│   ├── tools.py             # Developer commands
+│   └── utilities.py         # Shared utility functions
 │
 │
 ├── LICENSE                  # License
@@ -33,3 +33,5 @@ InSync/
 - **utils/utilities.py**: Shared utility functions used by both implementations
 - **utils/tools.py**: Developer commands for testing and debugging
 - **games/testfunc.py**: Testing utilities for individual functions
+
+## [WIKI](https://github.com/ocean-onion/In-Sync-OM-Public/wiki)
