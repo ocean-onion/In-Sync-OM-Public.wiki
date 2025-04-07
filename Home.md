@@ -1,5 +1,5 @@
 # Welcome to the In Sync wiki!
-#### 0.3.3
+#### 0.4.3
 ## Content
 ###  - [Installation](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/Installation)
 ###  - [License](https://github.com/ocean-onion/The-Mind-OM-Public/wiki/License)
